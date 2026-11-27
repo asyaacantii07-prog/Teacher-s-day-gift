@@ -1,0 +1,202 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff5f0;
+  font-family: Georgia, serif;
+  color: #795c54;
+  text-align: center;
+}
+
+.page {
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+.scene {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bear {
+  position: relative;
+  width: 180px;
+  height: 190px;
+  cursor: pointer;
+  transition: transform 1.2s ease;
+  animation: floating 2s infinite ease-in-out;
+}
+
+.bear.zoomed {
+  transform: scale(1.8);
+}
+
+.ear {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  background: #a87960;
+  border-radius: 50%;
+  top: 10px;
+  z-index: 1;
+}
+
+.left-ear {
+  left: 22px;
+}
+
+.right-ear {
+  right: 22px;
+}
+
+.bear-head {
+  position: absolute;
+  width: 145px;
+  height: 125px;
+  background: #c99778;
+  border-radius: 50%;
+  top: 25px;
+  left: 17px;
+  z-index: 3;
+}
+
+.eye {
+  position: absolute;
+  width: 9px;
+  height: 12px;
+  background: #49352e;
+  border-radius: 50%;
+  top: 48px;
+}
+
+.left-eye {
+  left: 42px;
+}
+
+.right-eye {
+  right: 42px;
+}
+
+.cheek {
+  position: absolute;
+  width: 19px;
+  height: 11px;
+  background: #eaa6a0;
+  border-radius: 50%;
+  top: 72px;
+}
+
+.left-cheek {
+  left: 19px;
+}
+
+.right-cheek {
+  right: 19px;
+}
+
+.muzzle {
+  position: absolute;
+  width: 42px;
+  height: 32px;
+  background: #f6ddc9;
+  border-radius: 50%;
+  left: 52px;
+  top: 68px;
+}
+
+.nose {
+  position: absolute;
+  width: 10px;
+  height: 7px;
+  background: #49352e;
+  border-radius: 50%;
+  top: 8px;
+  left: 16px;
+}
+
+.mouth {
+  position: absolute;
+  width: 10px;
+  height: 7px;
+  border-bottom: 2px solid #49352e;
+  border-radius: 50%;
+  top: 14px;
+  left: 16px;
+}
+
+.bear-body {
+  position: absolute;
+  width: 105px;
+  height: 90px;
+  background: #b98768;
+  border-radius: 50%;
+  left: 37px;
+  top: 112px;
+  z-index: 2;
+}
+
+.belly {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  background: #f6ddc9;
+  border-radius: 50%;
+  top: 18px;
+  left: 25px;
+}
+
+.letter-envelope {
+  position: absolute;
+  right: -5px;
+  bottom: 5px;
+  z-index: 4;
+  font-size: 34px;
+}
+
+@keyframes floating {
+  0%, 100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -10px;
+  }
+}
+
+button {
+  background: #c98f91;
+  color: white;
+  border: none;
+  padding: 13px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  margin: 12px;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.hidden {
+  display: none;
+}
+
+#letter {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 350px;
+  margin: 25px auto;
+  line-height: 1.8;
+  box-shadow: 0 5px 20px #00000010;
+}
